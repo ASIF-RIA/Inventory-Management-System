@@ -1,0 +1,2 @@
+user: imon	userid:1	changed the buying price of prd_id 1 , kitkat from 12.000000 to 50.000000 in Tue Nov 07 01:50:14 2023
+

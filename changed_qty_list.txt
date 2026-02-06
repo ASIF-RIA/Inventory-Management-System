@@ -1,0 +1,6 @@
+user: a	userid:1	added quantity of prd_id , kitkat 0 to 20 in Mon Oct 21 03:08:54 2019
+
+user: a	userid:1	added quantity of prd_id , kitkat 16 to 26 in Sun Jul 05 23:42:24 2020
+
+user: imon	userid:1	added quantity of prd_id , kitkat 0 to 20 in Tue Nov 07 01:51:55 2023
+
